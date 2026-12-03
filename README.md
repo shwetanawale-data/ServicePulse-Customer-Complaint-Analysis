@@ -71,7 +71,7 @@ complexity, and assignment patterns may differ.
 -   Agent-wise complaint performance
 -   Category-wise complaint analysis
 -   Four KPI cards
--   Interactive slicers for Priority, Channel, Category, and Agent Name
+-   Interactive slicers 
 
 ## Data Notes and Limitations
 
